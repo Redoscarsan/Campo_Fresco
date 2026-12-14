@@ -89,7 +89,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="340dp"
                 android:nestedScrollingEnabled="true"
-                tools:listitem="@android:layout/simple_list_item_2" />
+                tools:listitem="@layout/item_product" />
 
         </androidx.cardview.widget.CardView>
 
